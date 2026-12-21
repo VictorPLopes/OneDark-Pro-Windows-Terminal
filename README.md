@@ -57,11 +57,11 @@ Regardless of your terminal of choice, I highly recommend using it with [Starshi
 
 ![OneDark-Pro Color Scheme](/screenshots/onedark-pro.png)
 
-### Linux (CachyOS) + Ghostty + Fish + OneDark-Pro + Starship Prompt OneDark-Pro preset
+### Linux (CachyOS) + Ghostty + Fish + OneDark-Pro + [Starship Prompt OneDark-Pro preset](https://github.com/VictorPLopes/OneDark-Pro-Starship)
 
 ![OneDark-Pro Ghostty](/screenshots/onedark-pro-ghostty.png)
 
-### Windows 11 + Windows Terminal + Powershell + OneDark-Pro + Starship Prompt OneDark-Pro preset
+### Windows 11 + Windows Terminal + Powershell + OneDark-Pro + [Starship Prompt OneDark-Pro preset](https://github.com/VictorPLopes/OneDark-Pro-Starship)
 
 ![OneDark-Pro Windows Terminal](/screenshots/onedark-pro-windows-terminal.png)
 
