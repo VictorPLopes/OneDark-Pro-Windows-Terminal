@@ -7,6 +7,7 @@
   - [Screenshots](#screenshots)
     - [OneDark-Pro Color Scheme](#onedark-pro-color-scheme)
     - [Linux (CachyOS) + Ghostty + Fish + OneDark-Pro + Starship Prompt OneDark-Pro preset](#linux-cachyos--ghostty--fish--onedark-pro--starship-prompt-onedark-pro-preset)
+    - [Windows 11 + Windows Terminal + Powershell + OneDark-Pro + Starship Prompt OneDark-Pro preset](#windows-11--windows-terminal--powershell--onedark-pro--starship-prompt-onedark-pro-preset)
   - [Installation Instructions](#installation-instructions)
     - [X11 Installation](#x11-installation)
     - [iTerm color schemes](#iterm-color-schemes)
@@ -34,6 +35,7 @@
     - [Machine-readable schemes (JSONL)](#machine-readable-schemes-jsonl)
   - [Credits](#credits)
   - [Support me](#support-me)
+  - [Changelog](#changelog)
 
 ## Notice
 
@@ -332,5 +334,7 @@ Committed machine-readable sources:
 ## Support me
 
 If you like this theme, and my work, you can always support me via **[Ko-fi](https://ko-fi.com/victorplopes)**.
-</br>
+
 <a href='https://ko-fi.com/S6S7DTZCA' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
+## [Changelog](./CHANGELOG.md)
